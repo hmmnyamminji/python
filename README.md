@@ -14,3 +14,9 @@
 
 ## 이어지는 학습
 파이썬 기초 → 머신러닝(이 레포) → [딥러닝(DL)](https://github.com/hmmnyamminji/DL) → [AI 서비스 프로젝트(통학이)](https://github.com/hmmnyamminji/school-bus-safety)
+
+## 학습 기록
+파이썬 기초에서 프로젝트까지 순서대로 쌓았습니다.
+1. [python](https://github.com/hmmnyamminji/python) — 파이썬 기초, 데이터 전처리, 머신러닝, 웹 데이터 수집
+2. [DL](https://github.com/hmmnyamminji/DL) — 딥러닝 23일 실습 (CNN·YOLO·트랜스포머·RAG·에이전트)
+3. [school-bus-safety](https://github.com/hmmnyamminji/school-bus-safety) — 위 내용을 적용한 AI 서비스 프로젝트
